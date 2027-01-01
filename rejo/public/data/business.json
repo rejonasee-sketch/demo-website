@@ -1,0 +1,132 @@
+{
+  "name": "Rejo",
+  "tagline": "Everyday and festive wear for the whole family",
+  "currency": "INR",
+  "contact": {
+    "phone": "Sample: add your number",
+    "address": "Sample: add your shop address, Puducherry",
+    "hours": "10 AM to 9 PM, all days"
+  },
+  "delivery": {
+    "areas": "Puducherry and the rest of Tamil Nadu",
+    "puducherry": "1-2 working days, ₹40, free above ₹999",
+    "tamilNadu": "3-5 working days, ₹80, free above ₹1999"
+  },
+  "policies": {
+    "returns": "Return or exchange within 7 days with bill and tags. Items must be unused. Sale items are exchange only.",
+    "payment": "Cash on delivery (Puducherry only) and UPI.",
+    "alterations": "Free length alteration for jeans and kurtis bought at the shop."
+  },
+  "botInstructions": "Be friendly and brief. Suggest at most 3 products at a time. To order, ask the customer to contact the shop.",
+  "products": [
+    {
+      "id": "saree",
+      "name": "Soft Silk Saree",
+      "tamilName": "சாஃப்ட் சில்க் புடவை",
+      "category": "Women",
+      "price": 2499,
+      "image": "images/saree.svg",
+      "stockBySize": {
+        "Free size": 6
+      },
+      "description": "Pink saree with a gold zari border."
+    },
+    {
+      "id": "kurti",
+      "name": "Cotton Kurti",
+      "tamilName": "காட்டன் குர்த்தி",
+      "category": "Women",
+      "price": 699,
+      "image": "images/kurti.svg",
+      "stockBySize": {
+        "S": 4,
+        "M": 7,
+        "L": 2,
+        "XL": 0
+      },
+      "description": "Teal straight-cut cotton kurti."
+    },
+    {
+      "id": "lehenga",
+      "name": "Festive Lehenga Set",
+      "tamilName": "லெஹங்கா செட்",
+      "category": "Women",
+      "price": 3299,
+      "image": "images/lehenga.svg",
+      "stockBySize": {
+        "S": 0,
+        "M": 2,
+        "L": 3
+      },
+      "description": "Red skirt with a navy blouse."
+    },
+    {
+      "id": "shirt",
+      "name": "Men's Blue Formal Shirt",
+      "tamilName": "நீல சட்டை",
+      "category": "Men",
+      "price": 899,
+      "image": "images/shirt.svg",
+      "stockBySize": {
+        "M": 5,
+        "L": 8,
+        "XL": 0
+      },
+      "description": "Full-sleeve blue cotton-blend shirt."
+    },
+    {
+      "id": "tshirt",
+      "name": "Round Neck T-Shirt",
+      "tamilName": "டி-ஷர்ட்",
+      "category": "Men",
+      "price": 399,
+      "image": "images/tshirt.svg",
+      "stockBySize": {
+        "S": 10,
+        "M": 12,
+        "L": 9
+      },
+      "description": "Mustard yellow cotton T-shirt."
+    },
+    {
+      "id": "jeans",
+      "name": "Slim Fit Jeans",
+      "tamilName": "ஜீன்ஸ்",
+      "category": "Men",
+      "price": 1199,
+      "image": "images/jeans.svg",
+      "stockBySize": {
+        "30": 3,
+        "32": 6,
+        "34": 0
+      },
+      "description": "Mid-blue stretch denim."
+    },
+    {
+      "id": "veshti",
+      "name": "Cotton Veshti",
+      "tamilName": "காட்டன் வேஷ்டி",
+      "category": "Men",
+      "price": 549,
+      "image": "images/veshti.svg",
+      "stockBySize": {
+        "Free size": 15
+      },
+      "description": "White veshti with a zari and green border."
+    },
+    {
+      "id": "frock",
+      "name": "Girls' Party Frock",
+      "tamilName": "பார்ட்டி ஃப்ராக்",
+      "category": "Kids",
+      "price": 849,
+      "image": "images/frock.svg",
+      "stockBySize": {
+        "2-3 yrs": 3,
+        "4-5 yrs": 0,
+        "6-7 yrs": 4
+      },
+      "description": "Purple flared frock with a gold sash."
+    }
+  ]
+}
